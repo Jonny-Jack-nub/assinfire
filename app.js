@@ -152,7 +152,7 @@ function cut(id,box,stroke=6){
  const key='mask'+id+'_'+stroke
  return '<svg viewBox="'+box+'" aria-hidden="true"><defs><path id="'+key+'" d="'+masks[id]+'"/><clipPath id="clip'+key+'"><use href="#'+key+'"/></clipPath></defs><use href="#'+key+'" stroke="white" stroke-width="'+stroke+'" stroke-linejoin="round"/><image width="240" height="'+(id===15?135:id===9?427:320)+'" href="'+pics[id]+'" preserveAspectRatio="none" clip-path="url(#clip'+key+')"/></svg>'
 }
-$('.sanya').innerHTML=cut(6,'-25 23 290 290',3)
+$('.sanya').innerHTML=cut(6,'49 30 146 146',3)
 const wall=$('.wall')
 let z=20
 const layout=[

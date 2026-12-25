@@ -47,7 +47,7 @@ h1{width:94%;margin:3vw 0 72vw}h1 svg{font-size:151px}
 
 
 .legal strong{font-size:1.3vw}.legal p{font-size:1.8vw;max-width:42vw}
-.sanya{position:absolute;inset:22%;border-radius:50%;overflow:hidden;background:var(--y);border:2px solid black}
+.sanya{position:absolute;inset:33%;border-radius:50%;overflow:hidden;background:var(--y);border:2px solid black}
 .sanya svg{animation:none;display:block}
 .loud .sanya{animation:spin 1s linear infinite}
 #hits{padding:6vw 5%;background:var(--c);margin-top:-1.2vw;background-image:radial-gradient(#27125433 1px, transparent 1px);background-size:6px 6px}
@@ -100,5 +100,3 @@ h3{font:900 3vw/1 Arial;margin:.25em 0;letter-spacing:-.055em}
 .guide{top:7vw}
 @media(max-width:700px){.logo svg{width:24vw}#photos h2{font-size:8vw;letter-spacing:-.045em}.guide{top:auto}}
 @media(max-width:700px){#photos h2{font-size:7.4vw}}
-
-.stamp small{font:900 1.15em/.98 Arial;letter-spacing:.02em;margin-top:.2em;transform:rotate(-6deg);background:black;color:var(--y);border:0}
